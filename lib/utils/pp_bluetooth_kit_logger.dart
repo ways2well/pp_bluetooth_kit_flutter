@@ -32,7 +32,7 @@ class PPBluetoothKitLogger {
   static void i(String msg) {
     PPBluetoothKitLogger._logListener?.call("[PPSdk]:$msg");
 
-    if (PPBluetoothKitLogger._enabled) {
+    if (kDebugMode && PPBluetoothKitLogger._enabled) {
       print("[PPSdk]:$msg");
     }
   }
